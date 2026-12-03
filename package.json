@@ -50,5 +50,8 @@
     "*.{js,jsx,ts,tsx}": "oxlint --fix",
     "*.{js,jsx,ts,tsx,css,md,json}": "oxfmt"
   },
-  "packageManager": "npm@12.2.0"
+  "packageManager": "npm@12.2.0",
+  "overrides": {
+    "ws": "^8.23.1"
+  }
 }
