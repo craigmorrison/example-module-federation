@@ -11,7 +11,7 @@
     "start": "react-router-serve ./build/server/index.js"
   },
   "dependencies": {
-    "@module-federation/runtime": "^2.9.3",
+    "@module-federation/runtime": "^2.9.7",
     "@react-router/node": "^8.5.1",
     "@react-router/serve": "^8.5.1",
     "react": "^19.3.1",
