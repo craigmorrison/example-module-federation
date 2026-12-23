@@ -16,8 +16,10 @@ updates:
     labels:
       - maintenance
     cooldown:
-      default-days: 5
+      default-days: 3
       semver-major-days: 14
+      exclude:
+        - "@eekodigital/*"
     commit-message:
       prefix: chore
       prefix-development: chore
@@ -45,8 +47,10 @@ updates:
     labels:
       - maintenance
     cooldown:
-      default-days: 5
+      default-days: 3
       semver-major-days: 14
+      exclude:
+        - "@eekodigital/*"
     commit-message:
       prefix: chore
       prefix-development: chore
@@ -74,8 +78,10 @@ updates:
     labels:
       - maintenance
     cooldown:
-      default-days: 5
+      default-days: 3
       semver-major-days: 14
+      exclude:
+        - "@eekodigital/*"
     commit-message:
       prefix: chore
       prefix-development: chore
@@ -103,8 +109,10 @@ updates:
     labels:
       - maintenance
     cooldown:
-      default-days: 5
+      default-days: 3
       semver-major-days: 14
+      exclude:
+        - "@eekodigital/*"
     commit-message:
       prefix: chore
       prefix-development: chore
@@ -132,8 +140,10 @@ updates:
     labels:
       - maintenance
     cooldown:
-      default-days: 5
+      default-days: 3
       semver-major-days: 14
+      exclude:
+        - "@eekodigital/*"
     commit-message:
       prefix: chore
       prefix-development: chore
@@ -161,8 +171,10 @@ updates:
     labels:
       - maintenance
     cooldown:
-      default-days: 5
+      default-days: 3
       semver-major-days: 14
+      exclude:
+        - "@eekodigital/*"
     commit-message:
       prefix: chore
       prefix-development: chore
@@ -191,7 +203,7 @@ updates:
       - maintenance
       - github-actions
     cooldown:
-      default-days: 5
+      default-days: 3
     commit-message:
       prefix: chore
       include: scope
